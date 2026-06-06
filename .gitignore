@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Logs
+logs/
+*.log
+
+# Runtime memory data (personal — never commit)
+memory/session/*.json
+memory/working/*.json
+memory/longterm/*.json
+memory/longterm/archive/
+sessions/
+
+# Coder artifacts
+outputs/
