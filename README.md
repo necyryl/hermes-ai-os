@@ -84,6 +84,7 @@ You (Telegram)
 - [Architecture](docs/en/architecture.md) · [Архітектура](docs/uk/architecture.md)
 - [Capabilities](docs/en/capabilities.md) · [Можливості](docs/uk/capabilities.md)
 - [Configuration](docs/en/configuration.md) · [Налаштування](docs/uk/configuration.md)
+- [Ukrainian Localisation Hermes Agents](ukrainian-localisation-hermes-agents/README.md)
 - Deep design notes: [`architecture/`](architecture/)
 
 ## Project layout
